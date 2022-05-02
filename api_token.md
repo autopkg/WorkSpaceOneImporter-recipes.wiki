@@ -1,5 +1,5 @@
 ### Description
-The `api_token` key specifies the `aw-tenant-code`, or API key to be able to make API calls to your AirWatch environment.
+The `api_token` key specifies WorkSpace ONE REST API Token, or API key to be able to make API calls to your WorkSpace ONE environment.
 
 #### Example Usage:
 ```

@@ -1,5 +1,5 @@
 ### Description
-The `api_password` key specifies the password for the AirWatch user with API access that was specified in the `api_username` key.
+The `api_password` key specifies the password for the WorkSpace ONE user with API access that was specified in the `api_username` key.
 
 #### Example Usage:
 ```

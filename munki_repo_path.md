@@ -1,5 +1,5 @@
 ### Description
-The `munki_repo_path` key specifies where your Munki Repo is that contains the directories such as `pkgs` and `pkgsinfo`, which are used during the AirWatch Import process.
+The `munki_repo_path` key specifies where your Munki Repo is that contains the directories such as `pkgs` and `pkgsinfo`, which are used during the WorkSpace ONE Import process.
 
 #### Example Usage:
 ```

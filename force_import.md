@@ -1,5 +1,5 @@
 ### Description
-The `force_import` key can be used to upload ALL packages, package info plists, and package icons from a Munki repo into AirWatch.
+The `force_import` key can be used to upload ALL packages, package info plists, and package icons from a Munki repo into WorkSpace ONE.
 
 **NOT IMPLEMENTED YET**
 
