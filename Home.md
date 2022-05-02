@@ -1,1 +1,1 @@
-Welcome to the WorkSpaceOneImporter-recipes wiki!
+Welcome to the WorkSpaceOneImporter wiki!
