@@ -1,0 +1,11 @@
+**Input Variables:**
+ * [[munki_repo_path]]
+ * [[api_token]]
+ * [[api_username]]
+ * [[api_password]]
+ * [[ws1_api_url]]
+ * [[ws1_console_url]]
+ * [[ws1_groupid]]
+ * [[smart_group_name]]
+ * [[push_mode]]
+ * [[force_import]]

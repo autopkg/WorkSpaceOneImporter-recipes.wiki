@@ -1,0 +1,12 @@
+### Description
+The `push_mode` key specifies how the package should be made available to the Smart Group specified in the `smart_group_name` key. The two options for this key are `OnDemand` and `Auto`. If `OnDemand` is specified, the package will be made available to the Smart Group of machines, but not _pushed_. If `Auto` is specified, the package will automatically be pushed to all machines in the Smart Group.
+
+If not specified, a Push Mode of `Auto` will be used.
+
+#### Example Usage:
+```
+<key>push_mode</key>
+<string>On-Demand</string>
+```
+
+**Required**: False
