@@ -9,3 +9,4 @@
  * [[smart_group_name]]
  * [[push_mode]]
  * [[force_import]]
+ * [[import_new_only]]
