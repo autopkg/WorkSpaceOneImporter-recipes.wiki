@@ -3,7 +3,7 @@ The `import_new_only` key can be set to `false` to upload the latest version of 
 
 Defaults to `true` - meaning only if a set of files was imported into Munki in this session, it will be uploaded to WorkSpace ONE.
 
-**NOT IMPLEMENTED YET**
+**NOT IMPLEMENTED YET, only a version imported into Munki in the current session can be used**
 
 #### Example Usage:
 ```
