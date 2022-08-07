@@ -1,5 +1,5 @@
 ### Description
-The `b64encoded_api_credentials` key can be used instead of [[api_username]] and [[api_password]] in WorkSpace ONE.
+The `ws1_b64encoded_api_credentials` key can be used instead of [[ws1_api_username]] and [[ws1_api_password]] in WorkSpace ONE.
 
 This may be useful if a password contains characters that are not allowed in recipe override plist files.
 
@@ -11,7 +11,7 @@ Prepend the base64 string with "Basic "
 
 #### Example Usage:
 ```
-<key>b64encoded_api_credentials</key>
+<key>ws1_b64encoded_api_credentials</key>
 <string>Basic QVBJX1VTRVJOQU1FX0hFUkU6QVBJX1BBU1NXT1JEX0hFUkU=</string>
 ```
 
