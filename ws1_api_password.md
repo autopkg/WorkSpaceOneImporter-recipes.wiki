@@ -1,5 +1,6 @@
 ### Description
-The `ws1_api_password` key specifies the password for the WorkSpace ONE user with API access that was specified in the `api_username` key.
+The `ws1_api_password` key specifies the password for a WorkSpace ONE user with API access that was specified in the `api_username` key.
+<br><br>This is for the Basic authentication method.
 
 #### Example Usage:
 ```

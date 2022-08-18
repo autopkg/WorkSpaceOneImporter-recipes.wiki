@@ -9,6 +9,9 @@ The base64 string can be encoded from cli like so:
 ``echo -n "USERNAME:PASSWORD" | base64``
 Prepend the base64 string with "Basic "
 
+<br>This is for the Basic authentication method.<br><br>
+
+
 #### Example Usage:
 ```
 <key>ws1_b64encoded_api_credentials</key>
