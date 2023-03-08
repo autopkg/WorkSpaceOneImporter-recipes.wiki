@@ -13,3 +13,4 @@
  * [[ws1_groupid]]
  * [[ws1_smart_group_name]]
  * [[ws1_push_mode]]
+ * [[ws1_app_assignments]]

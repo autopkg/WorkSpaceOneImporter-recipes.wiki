@@ -7,4 +7,4 @@ The `ws1_smart_group_name` key specifies what Smart Group a package should be as
 <string>All Macs</string>
 ```
 
-**Required**: True
+**Required**: False, you can specify ws1_app_assignments instead
