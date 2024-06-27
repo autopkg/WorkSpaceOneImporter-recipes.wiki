@@ -1,5 +1,5 @@
 ### Description
-The `ws1_groupid` key specifies the Organizational Group that packages should be uploaded to. This can be a **string** for the name of the OG.
+The `ws1_groupid` key specifies the name of the Organizational Group that packages should be uploaded to. This can be a **string** for the name of the OG.
 
 #### Example Usage:
 ```
