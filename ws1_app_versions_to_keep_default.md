@@ -3,7 +3,7 @@ The `ws1_app_versions_to_keep_default` key specifies the default number of versi
 
 Default: '5'.
 
-See also `ws1_app_versions_to_keep`
+See also [[ws1_app_versions_to_keep]]
 
 <pre>
 

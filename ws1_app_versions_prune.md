@@ -6,6 +6,6 @@ To test what versions would be deleted, use in combination with a verbose level 
 
 Default: `dry_run`. Possible values: `True` or `False` or `dry_run`
 
-See also `ws1_app_versions_to_keep`
+See also [[ws1_app_versions_to_keep]]
 
 **Required**: False, you can leave it at the default setting of 'dry_run' so not old versions actually are removed.
