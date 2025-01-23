@@ -34,7 +34,7 @@ and skip those set for a future date until next run.
 When planning to automate app assignments for a software version in phases, you must 
 set [[ws1_update_assignments]] as well so assignments are processed on each Autopkg run.
 
-You will need to set [[ws1_import_new_only]] to False as well so imported app versions from earlier Autopkg runs are processed again for new assignments.
+You will need to set [[ws1_import_new_only]] to `false` as well so imported app versions from earlier Autopkg runs are processed again for new assignments.
 
 
 <BR>
