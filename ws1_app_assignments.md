@@ -4,15 +4,18 @@
 The processor adds the tag `#AUTOPKG` to each rule description to each rule it sets, and does not update rule sets that do
 not have the tag so any manual changes in the WS1 UEM console are not touched. After all assignments are applied, tag
 `#AUTOPKG_DONE` is added to the last assignment rule to avoid further processing.
-In the event all assignment rules for an app version are deleted, the processor skips updating. This is a safeguard in
+
+<BR>In the event all assignment rules for an app version are deleted, the processor skips updating. This is a safeguard in
 case an WS1 UEM operator intervened to prevent an app version being assigned to production Assignment Groups.
 
 The `distribution` and `restriction` sections together make up settings for one assignment rule, and are repeated in
 sequence as needed.
 The assignments rules must be specified in order of priority.
 
+<BR>
 
-#### `distr_delay_days`
+### distribution delay days
+`distr_delay_days`
 The number of days before the assignment is to be applied. If set to zero, the date of the Autopkg recipe run is used
 for newly uploaded app versions.
 The first assignment must have `distr_delay_days` set as zero, this becomes the base of the calculation for dates of
@@ -25,7 +28,20 @@ with effective_date in the future be deployed or be offered in the Hub or user p
 For that reason, the processor will postpone setting such assignment rules until the date they are to become effective,
 and skip those set for a future date until next run.
 
-####`app_delivery_method` can be set as `ON_DEMAND` or `AUTO`
+<BR>
+
+### update assignments
+When planning to automate app assignments for a software version in phases, you must 
+set [[ws1_update_assignments]] as well so assignments are processed on each Autopkg run.
+
+You will need to set [[ws1_import_new_only]] to False as well so imported app versions from earlier Autopkg runs are processed again for new assignments.
+
+
+<BR>
+
+`app_delivery_method` can be set as `ON_DEMAND` or `AUTO`
+
+<BR>
 
 #### API doc:
 https://as135.awmdm.com/API/help/#!/apis/10001?!%2FAppsV2%2FAppsV2_UpdateAssignmentRuleAsync

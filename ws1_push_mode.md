@@ -9,4 +9,4 @@ If not specified, a Push Mode of `Auto` will be used.
 <string>On-Demand</string>
 ```
 
-**Required**: False
+**Required**: False, you can specify ws1_app_assignments instead

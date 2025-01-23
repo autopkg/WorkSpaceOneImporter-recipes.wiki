@@ -14,6 +14,7 @@
 * [[ws1_smart_group_name]]
 * [[ws1_push_mode]]
 * [[ws1_app_assignments]]
+* [[ws1_update_assignments]]
 * [[ws1_app_versions_prune]]
 * [[ws1_app_versions_to_keep]]
 * [[ws1_app_versions_to_keep_default]]

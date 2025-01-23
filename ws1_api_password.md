@@ -5,7 +5,7 @@ The `ws1_api_password` key specifies the password for a WorkSpace ONE user with 
 #### Example Usage:
 ```
 <key>ws1_api_password</key>
-<string>MyAwesomeAPIPassword</string>
+<string>MySecretAPIPassword</string>
 ```
 
-**Required**: True
+**Required**: False, you can supply either oauth credentials or `ws1_b64encoded_api_credentials` instead
