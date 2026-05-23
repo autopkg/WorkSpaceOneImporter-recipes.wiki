@@ -44,7 +44,8 @@ You will need to set [[ws1_import_new_only]] to `false` as well so imported app 
 <BR>
 
 #### API doc:
-https://as135.awmdm.com/API/help/#!/apis/10001?!%2FAppsV2%2FAppsV2_UpdateAssignmentRuleAsync
+https://as135.awmdm.com/API/help/Docs/Explore?urls.primaryName=MAM%20API%20V2#/AppsV2/AppsV2_GetAssignmentRuleAsync
+https://as135.awmdm.com/API/help/Docs/Explore?urls.primaryName=MAM%20API%20V2#/AppsV2/AppsV2_UpdateAssignmentRuleAsync
 
 #### Example Usage, a recipe override for Firefox, Input section, in YAML format:
 ```
