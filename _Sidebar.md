@@ -18,3 +18,4 @@
 * [[ws1_app_versions_prune]]
 * [[ws1_app_versions_to_keep]]
 * [[ws1_app_versions_to_keep_default]]
+* [[ws1_prune_safeguard_halt_on_assigned]]
